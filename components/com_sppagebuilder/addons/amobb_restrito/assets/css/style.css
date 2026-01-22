@@ -1,0 +1,142 @@
+* {
+  margin:0; 
+  padding:0
+}
+.a-restrita {
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
+.a-restrita a {
+  background: #169E7A;
+  padding: 30px;
+  border-radius: 100%;
+  margin: 5px;
+  width: 140px;
+  height: 140px;
+  display:flex;
+  justify-content:center;
+  align-items: center;
+  position:relative;
+  color: #0f1615;
+}
+.a-restrita a span {
+
+}
+.a-restrita a i {
+  font-size: 70px
+}
+.m {
+  height: 400px;
+  padding-top: 125px;
+  display:flex;
+  justify-content:center;
+  align-items: center;
+}
+
+.a-restrita ul {
+  display:flex;
+  flex-basis: min-content;
+  padding:0
+}
+
+.a-restrita ul li {
+  display:flex;
+  border-radius: 200px;
+  height: 250px;
+  margin: 0 10px;
+  flex-basis: min-content;
+}
+
+.a-restrita ul li div {
+    display:flex;
+    border-radius: 200px;
+    height: 270px;
+    box-sizing: border-box;
+    flex-direction: column;
+    align-items: center;
+    border:2px solid #000;
+    flex-basis: min-content;
+    position: relative;
+    background: #fff;
+}
+
+.a-restrita ul li:nth-child(2n) div{
+  margin-top: -115px;
+  flex-direction: column-reverse;
+}
+
+.a-restrita ul li span {
+  text-align:center;
+  font-size: 1.3rem;
+  line-height: 1.6rem;
+  padding: 8px;
+  font-weight: 600;
+  top: 0;
+}
+
+@media screen and (max-width: 767px){
+    .a-restrita ul {
+      flex-wrap: wrap;
+      flex-basis: unset;
+      padding:0
+    }
+  .m {
+    height:auto;
+    padding: 20px 0
+  }
+  .a-restrita ul li {
+    width: 50%;
+    box-sizing: border-box;
+    justify-content: center;
+    margin: 0;
+    padding: 10px;
+    align-items: center;
+    flex-basis: unset;
+  }
+  .a-restrita ul li div {
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+    flex-basis: unset;
+  }
+  .a-restrita ul li:nth-child(2n) {
+    margin-top: 0;
+    flex-direction:column;
+    /* margin-bottom: 20px; */
+  }
+  .a-restrita ul li:nth-child(2n) div {
+    flex-direction: column;
+    margin-top: 0;
+    height: 100%;
+    justify-content: inherit;
+  }
+
+  .a-restrita ul li div {
+    justify-content:center;
+  }
+}
+
+@media screen and (max-width: 567px){
+    .a-restrita ul {
+      flex-direction:row !important;
+      flex-wrap: wrap;
+      flex-basis: unset;
+    }
+  .a-restrita ul li {
+    width: 100%;
+    box-sizing: border-box;
+    justify-content: center;
+    margin: 0;
+    padding: 10px;
+    align-items: center;
+  }
+  .a-restrita ul li div {
+    border-radius: 10px;
+  }
+  .a-restrita ul li:nth-child(2n) {
+    margin-top: 0;
+    flex-direction:column;
+    /* margin-bottom: 20px; */
+  }
+}

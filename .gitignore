@@ -1,0 +1,52 @@
+# Joomla! .gitignore
+
+# Pastas de conteúdo e uploads
+files/
+images/
+logs/
+novoamobb/
+
+# Pastas de cache e temporários
+cache/
+tmp/
+
+# Arquivos de configuração (contém senhas e dados sensíveis)
+configuration.php
+
+# Arquivos de log
+error_log
+*.log
+
+# Arquivos do sistema operacional
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Arquivos do editor
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Arquivos de backup
+*.bak
+*.backup
+*.old
+*.orig
+
+# Arquivos temporários PHP
+*.tmp
+
+# Arquivos de sessão
+sess_*
+
+# Arquivos de upload temporários
+*.part
